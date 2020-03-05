@@ -5,6 +5,7 @@ Project R2 - Install Simple PhotoSite in Ruby on Rails use SQLite database ONTO 
 * Deploy the Docker Container to the EC2 instance
 
 YouTube:
+https://youtu.be/UnNKPSasBO8
 
 # 2) Demonstration of Application working
 ### Create an account on docker hub
@@ -79,7 +80,7 @@ YouTube:
 ![](https://github.com/pioneerH/PhotoSite1/blob/master/20.png)
 
 # 3) Discussion of anything NOT working
-# 4) YouTube URL
+# 4) YouTube URL: https://youtu.be/UnNKPSasBO8
 # 5) Special Issue 1
 ## Q: what happens when an instance stops running?
 ### The service is down, and the site will freeze on loading. But we will not lose any data, it will be available when the instance runs again. One way to avoid that is to create an image of the instance and load it into s3 bucket as an AMI. People who have permission will be able to access the image for reloading or duplicating. 
