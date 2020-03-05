@@ -68,6 +68,16 @@ YouTube:
 ![](https://github.com/pioneerH/PhotoSite1/blob/master/13.png)
 ![](https://github.com/pioneerH/PhotoSite1/blob/master/14.png)
 
+* ### Launch the instance using elastic IP:3000
+![](https://github.com/pioneerH/PhotoSite1/blob/master/17.png)
+
+* ### :3000/user/index
+![](https://github.com/pioneerH/PhotoSite1/blob/master/18.png)
+
+* ### :3000/photo/index/id
+![](https://github.com/pioneerH/PhotoSite1/blob/master/19.png)
+![](https://github.com/pioneerH/PhotoSite1/blob/master/20.png)
+
 # 3) Discussion of anything NOT working
 # 4) YouTube URL
 # 5) Special Issue 1
